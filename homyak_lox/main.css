@@ -1,0 +1,49 @@
+.main_link {
+	color: red;
+	text-decoration: none;
+}
+.main_link {
+	color: red;
+	text-decoration: none;
+}
+.main_link:hover {
+	color: blue;
+	text-decoration: overline;
+	text-decoration-color: red;
+	cursor: pointer;
+}
+.main_link:visited {
+	color: grey;
+}
+#some_id::after {
+	content: "123";
+	color: red;
+	text-decoration: line-through;
+}
+
+/*body {
+	background-color: aqua;
+	color: blueviolet;
+	background-image: url(https://img.freepik.com/premium-psd/hamster-transparent-background_1037790-9866.jpg?semt=ais_hybrid&w=740);
+	background-repeat: no-repeat;
+	background-position: center;
+	color: aliceblue;
+	background: burlywood
+		url(https://img.freepik.com/premium-psd/hamster-transparent-background_1037790-9866.jpg?semt=ais_hybrid&w=740)
+		no-repeat center center;
+	height: 100vh;
+	background-size: cover;
+	background-attachment: fixed;
+}*/
+#first {
+	color: aliceblue;
+	background: burlywood
+		url(https://img.freepik.com/premium-psd/hamster-transparent-background_1037790-9866.jpg?semt=ais_hybrid&w=740)
+		no-repeat center center;
+	height: 500vh;
+	background-size: cover;
+	background-attachment: fixed;
+}
+#second {
+	height: 2000vh;
+}
